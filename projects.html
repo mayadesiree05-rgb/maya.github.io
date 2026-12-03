@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Maya</title>
+  <meta name="description" content="Projects by Maya.">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="index.html">Maya</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Dark mode" aria-pressed="false">Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Projects</h1>
+      <p class="prose">[Placeholder: a sentence introducing the projects below.]</p>
+
+      <!-- Shown by js/projects.js; without JavaScript it stays hidden and all cards show. -->
+      <div class="filters" id="filters" role="group" aria-label="Filter projects by tag" hidden>
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">web</button>
+        <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">design</button>
+        <button type="button" class="filter-btn" data-filter="writing" aria-pressed="false">writing</button>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-tags="web design">
+          <h3>Project One</h3>
+          <p>[Placeholder: a one-line description of this project.]</p>
+          <ul class="tags"><li>web</li><li>design</li></ul>
+          <a class="card-link" href="projects.html">View project</a>
+        </article>
+        <article class="card" data-tags="writing">
+          <h3>Project Two</h3>
+          <p>[Placeholder: a one-line description of this project.]</p>
+          <ul class="tags"><li>writing</li></ul>
+        </article>
+        <article class="card" data-tags="design">
+          <h3>Project Three</h3>
+          <p>[Placeholder: a one-line description of this project.]</p>
+          <ul class="tags"><li>design</li></ul>
+          <a class="card-link" href="projects.html">View project</a>
+        </article>
+        <article class="card" data-tags="web">
+          <h3>Project Four</h3>
+          <p>[Placeholder: a one-line description of this project.]</p>
+          <ul class="tags"><li>web</li></ul>
+        </article>
+        <article class="card" data-tags="writing design">
+          <h3>Project Five</h3>
+          <p>[Placeholder: a one-line description of this project.]</p>
+          <ul class="tags"><li>writing</li><li>design</li></ul>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p>&copy; 2026 Maya</p></div>
+  </footer>
+  <script src="js/projects.js"></script>
+</body>
+</html>
