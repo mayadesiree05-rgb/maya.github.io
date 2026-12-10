@@ -60,6 +60,19 @@
           <a class="card-link" href="projects.html">View project</a>
         </article>
       </div>
+
+      <section id="guestbook" class="guestbook" aria-labelledby="guestbook-title" hidden>
+        <h2 id="guestbook-title">Guestbook</h2>
+        <form id="guestbook-form" class="guestbook-form">
+          <label for="gb-name">Name</label>
+          <input id="gb-name" name="name" type="text" maxlength="50" required autocomplete="off">
+          <label for="gb-message">Message</label>
+          <textarea id="gb-message" name="message" rows="4" maxlength="500" required></textarea>
+          <button type="submit" class="btn">Sign the guestbook</button>
+        </form>
+        <p id="guestbook-status" class="guestbook-status" role="status"></p>
+        <ul id="guestbook-entries" class="guestbook-entries"></ul>
+      </section>
     </div>
   </main>
 
@@ -67,5 +80,6 @@
     <div class="wrap"><p>&copy; 2026 Maya</p></div>
   </footer>
   <script src="js/like.js"></script>
+  <script src="js/guestbook.js"></script>
 </body>
 </html>

@@ -139,6 +139,39 @@ main { flex: 1; padding: 3rem 0 4rem; }
 .like-btn:hover { background: var(--accent); color: var(--accent-text); }
 .like-count { color: var(--muted); }
 
+/* Guestbook */
+.guestbook { max-width: 65ch; margin-top: 3rem; }
+.guestbook[hidden] { display: none; }
+.guestbook-form { display: flex; flex-direction: column; gap: 0.4rem; align-items: flex-start; }
+.guestbook-form label { font-weight: bold; }
+.guestbook-form input,
+.guestbook-form textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.5rem 0.7rem;
+}
+.guestbook-form textarea { resize: vertical; }
+.guestbook-form .btn { margin-top: 0.6rem; cursor: pointer; }
+.guestbook-form .btn:disabled { opacity: 0.6; cursor: default; }
+.guestbook-status { color: var(--muted); margin: 1rem 0; }
+.guestbook-entries { list-style: none; margin: 0; padding: 0; }
+.entry {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 0.9rem;
+  overflow-wrap: anywhere;
+}
+.entry p { margin: 0; }
+.entry-head { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.3rem; }
+.entry-head strong { color: var(--text); }
+.entry-message { white-space: pre-wrap; }
+
 /* Filters */
 .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0; }
 .filters[hidden] { display: none; }

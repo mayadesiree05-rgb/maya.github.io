@@ -35,6 +35,7 @@ Hard rules:
 Defaults chosen for this spec (not requested explicitly, easy to change):
 - No analytics or trackers.
 - No third-party scripts, fonts or CDNs; system fonts only.
+- Exception: the guestbook on `index.html` (`js/guestbook.js`) sends requests to Supabase (the database). No Supabase script is loaded; it uses plain `fetch`, and only the public publishable key is in the code.
 
 ## 4. Design
 
