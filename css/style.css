@@ -125,6 +125,20 @@ main { flex: 1; padding: 3rem 0 4rem; }
 
 .interests { padding-left: 1.2rem; }
 
+/* Like button */
+.like { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 2rem; }
+.like[hidden] { display: none; }
+.like-btn {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.3rem 1rem;
+  font-weight: bold;
+}
+.like-btn:hover { background: var(--accent); color: var(--accent-text); }
+.like-count { color: var(--muted); }
+
 /* Filters */
 .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0; }
 .filters[hidden] { display: none; }
